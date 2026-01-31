@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460224426247",
+    "project_id": "storm-store-252b7",
+    "storage_bucket": "storm-store-252b7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460224426247:android:03a172aa395a47a73fd5a2",
+        "android_client_info": {
+          "package_name": "com.example.untitled18"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYs7fGrO-a4GwTQofVU_DyQpMCwI71mKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
